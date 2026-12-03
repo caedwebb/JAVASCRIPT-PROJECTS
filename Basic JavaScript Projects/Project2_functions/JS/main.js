@@ -9,6 +9,7 @@ function buttonFunction() {
     document.getElementById("Button_Text").innerHTML = Button_Text;
 }
 
+//function to concatenate strings and display them in an HTML element
 function concatFunction() {
     var sentence = "I am learning";
     sentence += " a lot from my coursework!";
