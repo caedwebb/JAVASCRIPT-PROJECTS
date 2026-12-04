@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Comparisons and Type Coercion</title>
+</head>
+
+<body>
+    <p id="string" onclick="typeof_hello()">What kind of data is "Hello World!"?</p>
+    <p id="string_output"></p>
+    <br>
+    <p id="numbers" onclick="typeof_numbers()">What kind of data is 12345?</p>
+    <p id="number_output"></p>
+    <br>
+    <p id="coercion" onclick="coercion()">What is the result of "100" + 5?</p>
+    <p id="coercion_output"></p>
+
+    <p onclick="div0()">What's 0 divided by 0?</p>
+    <p id="Div0"></p>
+    <br>
+    <p onclick="isNaN_test1()">Is "This Text" not a number?</p>
+    <p id="isNaN_test1"></p>
+    <br>
+    <p onclick="isNaN_test2()">Is "123" not a number?</p>
+    <p id="isNaN_test2"></p>
+    <br>
+    <p onclick="to_infinity()">What is 5 times 10 to the 311th power?</p>
+    <p id="to_infinity"></p>
+    <br>
+    <p onclick="neg_infinity()">What is -5 times 10 to the 311th power?</p>
+    <p id="neg_infinity"></p>
+    <br>
+    <p onclick="bool_true()">Is 10 greater than 5?</p>
+    <p id="bool_true"></p>
+    <br>
+    <p onclick="bool_false()">Is 10 less than 5?</p>
+    <p id="bool_false"></p>
+    <br>
+    <button onclick="console_log()" id="console_log">This logs math in the console!</button>
+    <br>
+    <br>
+    <button onclick="console_false()" id="console_false">This logs false in the console!</button>
+    <br>
+    <p id="is_true" onclick="is_true()">Is 10 equal to 10?</p>
+    <br>
+    <p id="is_false" onclick="is_false()">Is 10 equal to 5?</p>
+    <br>
+    <p id="type_is_true" onclick="type_is_true()">Is 10 equal to 10 as variables?</p>
+    <br>
+    <p id="type_is_false" onclick="type_is_false()">Is 10 equal to "10"?</p>
+    <br>
+    <p id="string_is_true" onclick="string_is_true()">Are the strings "Hello" and "Hello" equivalent?</p>
+    <br>
+    <p id="mismatched_string" onclick="mismatched_string()">Are cats dogs?</p>
+    <br>
+    <p id="oper_and_true" onclick="oper_and_true()">Are these two statements true? 5 > 2 && 3 &lt; 7</p>
+    <script src="JS/main.js"></script>
+    <br>
+    <p id="oper_and_false" onclick="oper_and_false()">Are these statements both true? 5 > 2 && 3 > 7</p>
+    <br>
+    <p id="oper_or_true" onclick="oper_or_true()">Are either of these statements true? 5 > 2 || 3 > 7</p>
+    <br>
+    <p id="oper_or_false" onclick="oper_or_false()">Are either of these statements true? 5 &lt; 2 || 3 > 7</2></p>
+    <br>
+    <p id="not" onclick="not()">Is this statement false? 5 &lt; 2</p>
+    <br>
+    <p id="notnot" onclick="notnot()">is this statement false? 5 > 2</p>
+</body>
+
+</html>
