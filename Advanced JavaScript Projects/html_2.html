@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="JavaScript/CSS/CSS_1.css">
+    <title>Advanced Javascript 2</title>
+</head>
+
+<body>
+    <h3>Contact Us</h3>
+    <form name = "contact" action="/action_page.php" onsubmit="return validateForm()" method="post">
+        <label for="fName">First Name</label>
+        <input type="text" id="fName" name="firstname" placeholder="Your first name...">
+        <label for="lName">Last Name</label>
+        <input type="text" id="lName" name="lastname" placeholder="Your last name...">
+        <label for="neighborhood">Neighborhood</label>
+        <select id="neighborhood" name="neighborhood">
+            <option value="Laurelhust">Laurelhurst</option>
+            <option value="Sellwood">Sellwood</option>
+            <option value="Gladstone">Gladstone</option>
+        </select>
+        
+        <input type="submit" value="Submit" >
+    </form>
+
+    <!--Template elements
+    <p id="ID_Name"></p>
+    <button onclick="function_Name()"></button>
+    -->
+    
+    <!--load JS after body has finished loading-->
+    <script src="JavaScript/JavaScript_2.js"></script>
+</body>
+
+</html>
