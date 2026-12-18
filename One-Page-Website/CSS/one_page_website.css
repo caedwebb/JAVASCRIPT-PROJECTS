@@ -1,0 +1,161 @@
+/*Import Roboto font from fonts.google.com*/
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Sacramento&display=swap');
+
+/*HEADERS*/
+h1, h2, h3{
+    font-family: 'Roboto', sans-serif;
+}
+
+h1{
+    font-size:xx-large;
+}
+
+h2{
+    font-size:x-large;
+}
+
+h3{
+    font-size:larger;
+}
+
+/*LIGHTBOX STYLING*/
+
+/*Rows & Columns*/
+.row > .column {
+    padding: 0 8px;
+}
+
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/*Creates three equal clumns that float next to each other*/
+.column {
+    float: left;
+    width: 31%;
+    margin: auto;
+}
+/*  The Modal (background) */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    padding-top: 100px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: black;
+}
+/*Lightbox Background*/
+.modal-content {
+    position: relative;
+    background-color: #fefebb;
+    margin: auto;
+    padding: 0;
+    width: 90%;
+    max-width: 1200px;
+}
+
+/*Thumbnail Column Styling*/
+.modal-column {
+    float: right;
+    width: 33%;
+    margin: auto;
+}
+
+/*Close Button*/
+.close {
+    color: white;
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.close:hover, .close:focus {
+    color: #999;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/*Hides slides by default*/
+.mySlides {
+    display: none;
+}
+
+/*Next and Prev buttons*/
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -50px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/*Position the Next button to the right*/
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+/* on hover, add a black background color with slight transparency*/
+.prev:hover, .next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+/*number text*/
+.numbertext {
+    color: #f2f2f2;
+    font-size: 12px;
+    padding: 8px 12px;
+    position: absolute;
+    top: 0;
+}
+
+/*Caption text*/
+.caption-container {
+    text-align: center;
+    background-color: black;
+    padding: 2px 16px;
+    color: white;
+}
+
+img.demo {
+    opacity: 0.6;
+}
+
+.active, .demo:hover {
+    opacity: 1;
+}
+
+img.hover-shadow {
+    transform: 0.3s;
+}
+
+.hover-shadow {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.3), 0 6px 20px 0 rgba(0, 0, 0, 0.2);
+}
+
+/*FORMS*/
+form input{
+    width:auto;
+    font-family: 'Roboto', sans-serif;
+    font-size: small;
+    border: 3px solid rgb(85, 85, 85);
+    border-radius: 3px;
+    margin: 10px 12px 10px 0;
+    box-sizing: border-box;
+}
