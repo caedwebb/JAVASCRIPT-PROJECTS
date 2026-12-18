@@ -1,0 +1,90 @@
+/*Body Styling*/
+
+body {
+    background-color: bisque;
+}
+
+/*Text Styling*/
+
+h1, h3 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+h1 {
+    color: brown; 
+    text-shadow: 3px 3px 2px #444444;
+}
+
+h3 {
+    color: maroon;
+    text-shadow: 2px 2px 5px rgb(80, 80, 80, 0.6);
+}
+
+div {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: larger;
+    color:#444444;
+}
+
+/*Menu Div/Block styling*/
+#menuBG {
+    width: 400px;
+    height: 470px;
+    margin: 10px auto;
+}
+
+#frmMenu {
+    width: 600px;
+    height: 300px;
+    float: left;
+}
+
+#totalPrice {
+    width: 200px;
+    height: 190px;
+    margin: 0 auto;
+    float: right;
+}
+
+/*Customization menu div styling*/
+.left {
+    width: 200px;
+    height: 300px;
+    float: left;
+}
+
+.mid {
+    width: 200px;
+    height: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    float: left;
+}
+
+.right {
+    width: 200px;
+    height: 300px;
+    float: right;
+}
+
+/*Order summary styling*/
+#showText {
+    width: 200px;
+    height: 190px;
+    margin: 0px auto;
+    float: left;
+}
+
+#cart {
+    top: 0;
+    margin: 0px auto;
+    width: 400px;
+    height: 200px;
+}
+
+/*Button Styling*/
+#btnOrder {
+    margin: 10px 0px 0px 100px;
+    width: 100px;
+    height: 40px;
+}
