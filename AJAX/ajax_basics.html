@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<title>Basic AJAX Demo</title>
+	<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+	<div class='container' id="content">
+		<h1>Sign up for our Newsletter</h1>
+		<div class="display">
+			<form>
+				<!--Form for user to input name and email address for newsletter signup-->
+				<input id="fullName" placeholder="Name">
+				<input placeholder="Email">
+				<!--Submit button that replaces the form div with a thank you message via an XHR request-->
+				<input onclick="getMsg();" type="button" class="btn" value="Submit"/>
+				<!--Button to call the getContent() function and display the contents of content.html-->
+				<input onclick="getContent();" type="button" class="btn" value="See More"/>
+			</form>
+		</div>
+	</div>
+	<script src="ajaxScript.js"></script>
+</body>
+</html>
