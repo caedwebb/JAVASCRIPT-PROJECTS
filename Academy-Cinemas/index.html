@@ -62,7 +62,7 @@
       <h1>NOW PLAYING</h1>
       <!--BEN-HUR-->
       <div class="d-flex flex-row flex-wrap spacer" id="ben-hur">
-        <div class="col-lg-5 mx-auto">
+        <div class="col-lg-5 mx-auto" data-movie="1">
           <span class="d-inline-block" tabindex="0" 
           data-bs-toggle="popover" 
           data-bs-trigger="hover focus"
@@ -71,7 +71,8 @@
           <img src="images/ben-hur.jpg" class="img-fluid" alt="Ben Hur Movie Poster">
           </span>
         </div>
-        <div class="card col-lg-5 mx-auto">
+        <!--data-movie attribute creates a reference for movie/showtime auto-fill functions-->
+        <div class="card col-lg-5 mx-auto" data-movie="1">
           <div class="card-body">
             <h3 class="card-title">Ben-Hur</h3>
             <!--BEN-HUR MOVIE DESCRIPTION-->
@@ -104,7 +105,7 @@
       </div>
       <!--THE DAY THE EARTH STOOD STILL-->
       <div class="d-flex flex-row flex-wrap-reverse spacer" id="stood-still">
-        <div class="card col-lg-5 mx-auto">
+        <div class="card col-lg-5 mx-auto" data-movie="2">
           <div class="card-body">
             <h3 class="card-title">The Day the Earth Stood Still</h3>
             <!--THE DAY THE EARTH STOOD STILL MOVIE DESCRIPTION-->
@@ -156,7 +157,7 @@
           <img src="images/vertigo.jpg" class="img-fluid" alt="Vertigo Movie Poster">
           </span>
         </div>
-        <div class="card col-lg-5 mx-auto">
+        <div class="card col-lg-5 mx-auto" data-movie="3">
           <div class="card-body">
             <h3 class="card-title">Vertigo</h3>
             <!--VERTIGO MOVIE DESCRIPTION-->
@@ -308,6 +309,7 @@
       </footer>
     </div>
   </section>
+  <!--Import bootstrap popper JS functionality-->
   <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"
     integrity="sha384-oBqDVmMz9ATKxIep9tiCxS/Z9fNfEXiDAYTujMAeBAsjFuCZSmKbSSUnQlmh/jp3"
     crossorigin="anonymous"></script>
